@@ -4,7 +4,7 @@ body {
   color: #123044;
 }
 
-/* NAVBAR */
+/* NAVBAR John */
 .navbar {
   background: #d9f3fc;
   border-bottom: 2px solid #90d5e8;
@@ -24,7 +24,7 @@ body {
   color: #00a6c7;
 }
 
-/* BANNER */
+/* BANNER John */
 .banner {
   text-align: center;
   padding: 20px 20px;
@@ -38,7 +38,7 @@ body {
   margin-bottom: 25px;
 }
 
-/* PLEDGE BUTTON */
+/* PLEDGE BUTTON John */
 .btn-pledge {
   border: 2px solid black;
   color: black;
@@ -53,7 +53,7 @@ body {
 
 /* MAIN PAGE */
 
-/* STATS */
+/* STATS Ríain */
 .impacts {
   padding: 30px 15px;
   text-align: center;
@@ -70,7 +70,7 @@ body {
   gap: 15px;
 }
 
-/* BOXES */
+/* BOXES Ríain */
 .impact-card {
   width: 100%;
   max-width: 600px;
@@ -87,7 +87,7 @@ body {
   color: #087e8b;
 }
 
-/* IMAGES */
+/* IMAGES Ríain */
 .impact-img {
   width: 480px;
   height: 370px;
@@ -110,7 +110,7 @@ body {
   margin-bottom: 10px;
 }
 
-/* TOPIC CARDS */
+/* TOPIC CARDS Ríain */
 .topic-card {
   border: 2px solid #75c9df;
   border-radius: 15px;
@@ -220,7 +220,7 @@ footer p {
   margin: 0;
 }
 
-/* LINE CHARTS */
+/* LINE CHARTS Ríain */
 .chart-container {
   position: relative;
   width: 100%;
@@ -233,7 +233,7 @@ footer p {
   box-shadow: 0 3px 8px rgba(0, 95, 131, 0.08);
 }
 
-/* PIE CHART */
+/* PIE CHART  Ríain */
 .pie-chart {
   max-width: 1000px;
   height: 600px;
